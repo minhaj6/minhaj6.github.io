@@ -14,6 +14,7 @@ My research centers on resilient positioning, navigation, and timing (PNT) and c
 I completed my undergraduate degree (BSc in Electrical Engineering) at the Islamic University of Technology, Bangladesh. Before joining the University of Alabama, I worked as a Research Engineer (embedded systems) at Cybernetics Hi Tech Solutions and as an engineering intern at ANTS Aerial Systems, both in Dhaka, Bangladesh.
 
 ## News
+- **2026** - Five papers accepted at the *2027 IEEE/ION Position, Location and Navigation Symposium (PLANS 2027)* in Portland, Oregon (April 12–15, 2027), three of them as first author, on GNSS spoofing detection and mitigation, SBAS integrity and message forgery for drone operations, resilient RTK infrastructure, and LiDAR–inertial localization in GNSS-denied environments.
 - **2026** - Accepted papers at *ION GNSS+ 2026* and *GNU Radio Conference 2026* on GNSS spoofing, resilient navigation, and bringing PocketSDR front-ends to the GNU Radio ecosystem.
 - **2026** - Journal articles published in *Transportation Research Record* and the *IEEE Internet of Things Journal* on multi-sensor fusion and trajectory forecasting for proactive work zone safety.
 - **2026** - Contributing to the open-source [GNSS-SDR](https://gnss-sdr.org/) software receiver and releasing [gr-pocketsdr](https://github.com/Minhaj6), a GNU Radio out-of-tree module.
